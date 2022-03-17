@@ -1,0 +1,6 @@
+# The game
+This is a 2D collaborative game, which is inspired by the Hollow Knight game. The objective is to capture the 3 masks that appear on top of the map. The first player moves the character and has the ability to transform it through the movement of an accelerometer connected to an FPGA Arty board. The second player uses the mouse to create platforms that the character uses to reach the masks. The 
+
+# Game architecture
+The architecture of this project is made of 6 VHDL components: the picoblaze, UART, SPI, LED output and display output modules, and an input register. The communication with the computer is made through the uart module, which sends and receives data between the Arty and the computer. The position data is read through the SPI module, which acts as a slave in the SPI protocole, and is conected to the picoblaze module, as its master. The picoblaze soft processor takes all the inputs and generates the outputs depending on the conditions previously stated on the assembly language code. The wiring of the components is made on a top-level file, which uses temporal signals to connect inputs and outputs to all the components. The graphic side is made on Processing, and consists of a series of functions that generate all the game, and three classes for the mask and the two characters.
+
