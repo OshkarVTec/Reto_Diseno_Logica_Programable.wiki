@@ -1,5 +1,5 @@
 The components are wired on a top-level file. The block diagram is the following.
-
+![Block diagram](https://github.com/OshkarVTec/Reto_Diseno_Logica_Programable/blob/main/SmartSelect_20220318-085334_Samsung%20Notes.jpg)
 The resulting Schematic in Vivado corresponds to the previous diagram.
 ![Schematic](https://github.com/OshkarVTec/Reto_Diseno_Logica_Programable/blob/main/Esquematico.jpg)
 The top-level file includes all the components first, and then connects them using temporal signals and its input and output ports.
