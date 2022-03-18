@@ -13,4 +13,8 @@ Each frame will appear on screen depending on a variable called _state_, also th
 
 For the jump we implemented a y-axis acceleration to represent a vertical movement, also there is a gravity value to reduce the y-axis acceleration.
 
-The character transformation implements another flag called _transformation_ depending on the value of this flag tha character will have  a knight's form or a worm's form, this flag also allows the the shapeshift using the accelerometer. To implement the altwern form of the worm we do the same process as the knight only changing  
+The character transformation implements another flag called _transformation_ depending on the value of this flag tha character will have  a knight's form or a worm's form, this flag also allows the the shapeshift using the accelerometer. To implement the altern form of the worm we do the same process as the knight only changing the images for the animations.
+
+# Stage design
+The stage in the game is also very important, for the platform generation we generate a 16*8 matrix, each tile ie 80x80 pixels and has a boolean value, this value admits if the tile is available or not, if the tile is not available in that tile will appear a platform, this platform has gravity physics, its able to stop the knight's fall and allows him to jump if he is above them.
+
