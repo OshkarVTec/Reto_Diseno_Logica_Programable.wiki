@@ -1,7 +1,7 @@
 The components are wired on a top-level file. The block diagram is the following.
 
 The resulting Schematic in Vivado corresponds to the previous diagram.
-
+![Schematic](https://github.com/OshkarVTec/Reto_Diseno_Logica_Programable/blob/main/Esquematico.jpg)
 The top-level file includes all the components first, and then connects them using temporal signals and its input and output ports.
 There is a multiplexor signal that selects the input depending on the required port.
 
